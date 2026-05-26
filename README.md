@@ -1,2 +1,2 @@
-# testrepo
+# courseratestrepo
 First repository for Coursera
